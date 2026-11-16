@@ -154,7 +154,7 @@ export const initMessageWorker = (io) => {
       }
 
       if (type === 'SEND_TEMPLATE') {
-        const { recipientPhone, clientName, templateName, languageCode, phoneNumberId, accessToken } = data;
+        const { recipientPhone, clientName, templateName, languageCode, phoneNumberId, accessToken, userId, senderNumber } = data;
 
         try {
           const url = `https://graph.facebook.com/v19.0/${phoneNumberId}/messages`;
@@ -210,7 +210,7 @@ export const initMessageWorker = (io) => {
           }
 
           const savedMessage = await Message.create({
-            userId: data.userId || null,
+            userId: userId || null,
             whatsappMessageId: whatsappMessageId || `local-${Date.now()}`,
             senderNumber: process.env.MY_BUSINESS_NUMBER || 'ME',
             receiverNumber: cleanPhone,
@@ -223,7 +223,7 @@ export const initMessageWorker = (io) => {
           });
 
           await Contact.findOneAndUpdate(
-            { phoneNumber: { $in: [cleanPhone, `+${cleanPhone}`] } },
+            { phoneNumber: { $in: [cleanPhone, `+${cleanPhone}`] }, userId: userId || null },
             {
               lastMessage: `[Template: ${trimmedTemplate}]`,
               lastInteractionAt: new Date(),
