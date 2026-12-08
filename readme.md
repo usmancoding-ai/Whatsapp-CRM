@@ -1,3 +1,8 @@
+<img width="1595" height="773" alt="Untitled Design (5)" src="https://github.com/user-attachments/assets/b5777b6a-b27b-4971-90e4-10b73622b2f5" />
+<img width="1598" height="769" alt="Untitled Design (1)" src="https://github.com/user-attachments/assets/ff37615c-023c-4ffa-b2da-8fb35f1ed400" />
+
+
+
 # WhatsApp CRM & Broadcast Platform
 
 A full-stack WhatsApp Customer Relationship Management (CRM) and marketing broadcast platform powered by the official **Meta WhatsApp Cloud API**. It allows businesses to manage real-time customer conversations, run template campaigns, and handle media messaging from a centralized web dashboard.
