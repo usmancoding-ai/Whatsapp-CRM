@@ -31,7 +31,7 @@ A full-stack WhatsApp Customer Relationship Management (CRM) and marketing broad
 1. **Clone Repository:**
 ```bash
 git clone https://github.com/usmancoding-ai/Whatsapp-CRM.git
-cd whatsapp-crm
+cd Whatsapp-CRM
 ```
 
 2. **Backend Setup:**
