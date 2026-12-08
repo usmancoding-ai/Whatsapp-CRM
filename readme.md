@@ -1,4 +1,4 @@
-# WhatsApp Messaging / Automation System
+# WhatsApp CRM & Broadcast Platform
 
 A full-stack WhatsApp Customer Relationship Management (CRM) and marketing broadcast platform powered by the official **Meta WhatsApp Cloud API**. It allows businesses to manage real-time customer conversations, run template campaigns, and handle media messaging from a centralized web dashboard.
 
